@@ -1,0 +1,28 @@
+==================================================
+PLAGIARISM DETECTION REPORT
+==================================================
+
+Naive Similarity      : 85.71%
+KMP Similarity        : 85.71%
+Rabin-Karp Similarity : 85.71%
+
+Final Similarity      : 85.71%
+Similarity Level      : Very High Similarity
+Status                : Potential Plagiarism Detected
+
+Matched Phrases:
+1. programming problems
+2. computer science. st
+3. understand searching
+4. searching sorting st
+5. subjects in computer
+6. students should unde
+7. these concepts help
+8. help in solving real
+9. sorting stacks queue
+10. should understand se
+11. science. students sh
+12. problems efficiently
+13. algorithms are impor
+14. important subjects i
+15. concepts help in sol

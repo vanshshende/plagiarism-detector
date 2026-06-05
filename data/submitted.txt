@@ -1,0 +1,5 @@
+Algorithms are important subjects in Computer Science.
+
+Students should understand searching and sorting techniques.
+
+These concepts help solve programming problems effectively.

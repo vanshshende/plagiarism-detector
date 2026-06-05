@@ -1,0 +1,5 @@
+Data Structures and Algorithms are important subjects in Computer Science.
+
+Students should understand searching, sorting, stacks, queues, trees and graphs.
+
+These concepts help in solving real-world programming problems efficiently.
